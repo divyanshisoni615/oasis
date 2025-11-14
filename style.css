@@ -1,0 +1,163 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7ff;
+  color: #222;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #6c63ff;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #6c63ff;
+}
+
+/* Hero Section */
+.hero {
+  padding: 150px 8% 100px;
+  background: linear-gradient(135deg, #6c63ff, #8d72ff, #d66bff);
+  color: white;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-text h1 span {
+  color: #ffe66d;
+}
+
+.hero-text h3 {
+  font-size: 22px;
+  margin-bottom: 18px;
+  opacity: 0.9;
+}
+
+.hero-text p {
+  font-size: 16px;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #fff;
+  color: #6c63ff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #f1f1f1;
+}
+
+/* Section Titles */
+.section-title {
+  text-align: center;
+  margin: 50px 0 25px;
+  font-size: 32px;
+  color: #6c63ff;
+}
+
+/* About Section */
+.about {
+  padding: 0 8% 40px;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Skills */
+.skills {
+  padding: 20px 8% 50px;
+}
+
+.skill-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skill {
+  background: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #6c63ff;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+}
+
+/* Education */
+.education {
+  padding: 20px 8% 50px;
+}
+
+.edu-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 15px auto;
+  max-width: 650px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.edu-card h3 {
+  color: #6c63ff;
+}
+
+/* Contact */
+.contact {
+  padding: 20px 8% 50px;
+  text-align: center;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 18px 0;
+  margin-top: 40px;
+}
